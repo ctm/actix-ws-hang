@@ -1,0 +1,14 @@
+[package]
+name = "actix-ws-hang"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = { version = "4.12.1", features = ["rustls-0_23"] }
+rustls = "0.23.36"
+futures = "0.3"
+rustls-pki-types = "1.13.2"
+actix-ws = "0.3.0"
+log = "0.4.29"
+env_logger = { version = "0.11.8", default-features = false }
+x509-parser = "0.16"
