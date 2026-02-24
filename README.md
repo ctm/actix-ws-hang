@@ -1,4 +1,9 @@
-# Actix-ws hang
+# Actix-ws hang (historical use only)
+
+This demo is not needed. Actix-ws 0.4.0 fixed the bug that this app
+demonstrated.
+
+## Ancient Info
 
 This is a test case that shows that when using the `wss:` protocol,
 actix-ws's stream doesn't end when the connection is abruptly closed,
